@@ -1,4 +1,4 @@
-``# OPENMRS API 
+# OPENMRS API 
 
 ## Terms 
 
