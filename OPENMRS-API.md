@@ -1,4 +1,4 @@
-# OPENMRS API 
+``# OPENMRS API 
 
 ## Terms 
 
@@ -22,10 +22,13 @@
 
 * End point : /openmrs/ws/rest/v1/user  
 
-* * GET /openmrs/ws/rest/v1/user 
+`GET /openmrs/ws/rest/v1/user `
 
-* * POST /openmrs/ws/rest/v1/user 
+`POST /openmrs/ws/rest/v1/user `
 
-* Privilege 
+## Privilege 
 
-* * Permissions like add patients or edit observations 
+> Permissions like add patients or edit observations 
+### Create privilege
+
+
