@@ -45,6 +45,41 @@
 ### Delete privilege
 * 404 Not Found -> if the privilege not exists
 * 500 Internal server error -> if user is trying to delete any currently used privilege
+## Person
+> Patients, any patient relative or caretaker, Providers, and Users.
+### Subresource types
+* Names
+* Addresses
+* Person Attributes
+## Patient
+> Anyone who receives care in OpenMRS must be a Patient. A Patient is also a Person
+## PatientIdentifierSource
+### Create a PatientIdentifierSource
+> There are 3 types of PatientIdentifierSource you can create via REST API:
+* SequentialIdentifierGenerator
+
+* RemoteIdentifierSource
+
+* IdentifierPool
+
+### Create IdentifierPool
+> pre-allocated reservoir of medical record numbers
+
+`eg:Imagine a central server generates 10,000 unique, complex patient IDs ahead of time and dumps them into a digital "pool."
+When a clinic or a frontend JavaScript application needs an ID, it doesn't calculate a new one. It simply pulls ("claims") an available ID out of this pool.
+Once an ID is claimed, it is flagged so no other clerk or system can use it.`
+
+## AutoGenerationOption
+> encapsulates the options for Auto-Generating a Patient Identifier.
+
+## Patient Identifier LogEntry
+
+## Relation Type
+>  the types of relationships between Persons
+## Visits
+> a time when a patient is actively interacting with the the healthcare system, typically at a location
+
+
 
 
 
