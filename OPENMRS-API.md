@@ -79,6 +79,9 @@ Once an ID is claimed, it is flagged so no other clerk or system can use it.`
 ## Visits
 > a time when a patient is actively interacting with the the healthcare system, typically at a location
 
+<img width="598" height="518" alt="Screenshot 2026-06-10 at 09 58 56" src="https://github.com/user-attachments/assets/4acfd3d9-a2c0-4b8c-beee-35218660fda4" />
+
+
 
 
 
