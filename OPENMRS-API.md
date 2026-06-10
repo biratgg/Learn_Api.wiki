@@ -88,6 +88,10 @@ Once an ID is claimed, it is flagged so no other clerk or system can use it.`
 ## Visits Attribute Type
 >  record extra information about visits
 ## Location
+### Create a location
+
+<img width="601" height="736" alt="Screenshot 2026-06-10 at 12 50 08" src="https://github.com/user-attachments/assets/88264500-9dbc-4e81-b577-62a3d596726d" />
+
 
 
 
