@@ -92,6 +92,18 @@ Once an ID is claimed, it is flagged so no other clerk or system can use it.`
 
 <img width="601" height="736" alt="Screenshot 2026-06-10 at 12 50 08" src="https://github.com/user-attachments/assets/88264500-9dbc-4e81-b577-62a3d596726d" />
 
+## Location Tag Type
+> Tags are strings attached to an entity (like tagging of blog entries) to form a folksonomy and/or to categorize data
+
+## Location Attribute Type
+> To record extra information about locations
+
+## Encounters
+> An encounter represents an interaction between a patient and the healthcare system at a single point in time
+
+<img width="593" height="850" alt="Screenshot 2026-06-11 at 13 51 46" src="https://github.com/user-attachments/assets/2739117b-6a1e-40f6-bbcf-f957fecef8ed" />
+
+
 
 
 
