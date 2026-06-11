@@ -103,11 +103,13 @@ Once an ID is claimed, it is flagged so no other clerk or system can use it.`
 
 <img width="593" height="850" alt="Screenshot 2026-06-11 at 13 51 46" src="https://github.com/user-attachments/assets/2739117b-6a1e-40f6-bbcf-f957fecef8ed" />
 
+## Encounter Type
+
+## Encounter Role
 
 
-
-
-
+## Concepts
+> Concepts are the individual data points collected from a population of patients
 
 
 
