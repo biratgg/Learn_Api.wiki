@@ -111,6 +111,12 @@ Once an ID is claimed, it is flagged so no other clerk or system can use it.`
 ## Concepts
 > Concepts are the individual data points collected from a population of patients
 
+### Create a concept
+<img width="610" height="790" alt="Screenshot 2026-06-11 at 15 51 37" src="https://github.com/user-attachments/assets/c77b5d25-0638-40f1-a9bb-eb6cadf51ef4" />
+
+
+
+
 
 
 
