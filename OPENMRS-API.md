@@ -155,6 +155,16 @@ Complex value, analogous to HL7 Embedded Datatype.
 ## Concept Stop Word
 >  a specific word or phrase that the system's search engine is instructed to ignore
 
+## Program
+> belonging to a group for which a particular set of coordinated interventions is to be followed(not used currently in hospitals)
+
+## Task
+>piece of code that runs automatically behind the scenes at specific times to keep the system healthy, updated, and efficient.
+
+## Observations
+
+## Order
+> represents a request from a provider such as a lab test, procedure, referral, etc.
 
 
 
